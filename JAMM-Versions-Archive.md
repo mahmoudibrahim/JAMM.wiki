@@ -4,7 +4,7 @@
 
 Versions older than JAMM1.0.7rev2 (including the version used in the publication JAMMv1.0.4rev1) can be found on this page.
 
-### Old Releases
+## Older Releases
 
  * [JAMM v1.0.7rev1](https://drive.google.com/file/d/0B8nxBVNVchN9VnBEMGVjZEtHVlk/view?usp=sharing)
 
@@ -35,7 +35,7 @@ Changelog: fixed a bug with constructing read count profiles.
 * [JAMM v1.0.4](https://drive.google.com/file/d/0B8nxBVNVchN9V0ttY2EyclJRblE/edit?usp=sharing)
 
 
-### Old Development Versions (Not Released!)
+## Old Development Versions (Not Released!)
 
  * [JAMM v1.0.7](https://drive.google.com/file/d/0B8nxBVNVchN9UEphazg1dW4wR0k/view?usp=sharing)
 
