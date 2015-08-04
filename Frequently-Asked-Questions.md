@@ -2,7 +2,7 @@
 
 Use the 7th column in the reported narrowPeak file. Following the specification of the narrowPeak format, this should be the "signal" value. But in JAMM's output, it's actually the peak score.
 
-###v What is the "filtered.peaks.narrowPeak" File?
+### What is the "filtered.peaks.narrowPeak" File?
 
 "filtered.peaks.narrowPeak" is a subset of "all.peaks.narrowPeak". In the terminal output from JAMM, there are two lines at the very end of JAMM's terminal output, for example:
 
