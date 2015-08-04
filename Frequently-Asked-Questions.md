@@ -7,6 +7,7 @@ Use the 7th column in the reported narrowPeak file. Following the specification 
 "filtered.peaks.narrowPeak" is a subset of "all.peaks.narrowPeak". In the terminal output from JAMM, there are two lines at the very end of JAMM's terminal output, for example:
 
 `Minimum Peak Width Used to Produce Filtered List: 45
+
 Minimum Peak Score Used to Produce Filtered List: 241.142054066168`
 
 So JAMM estimates a minimum peak width and a minimum score (column 7 in the narrowPeak file), then throws out all peaks that have a score or width lower than those numbers to give you the filtered list. Note though that this filtered list is NOT the "final" list of "highly-confident" peaks (see the next question).
