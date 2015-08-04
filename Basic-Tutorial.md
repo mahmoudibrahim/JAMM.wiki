@@ -1,5 +1,5 @@
 
-Before going ahead with this tutorial, please make sure JAMM is running properly on your machine using the small dataset provided {here](https://drive.google.com/file/d/0B8nxBVNVchN9cFFzQnQxMnNQUjQ/edit?usp=sharing).
+Before going ahead with this tutorial, please make sure JAMM is running properly on your machine using the small dataset provided [here](https://drive.google.com/file/d/0B8nxBVNVchN9cFFzQnQxMnNQUjQ/edit?usp=sharing).
 
 The purpose of this tutorial is to help you get started with running JAMM. The tutorial uses ENCODE (Broad Institute) H3K27ac ChIP-Seq full dataset from HeLa-S3 cells.
 
