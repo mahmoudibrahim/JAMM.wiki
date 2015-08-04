@@ -1,10 +1,10 @@
-## Downloading Latest JAMM Release
+### Downloading the Latest JAMM Release
 
 **Latest JAMM releases (going back to JAMMv1.0.7rev2) can be found on the _[Github Release Page](https://github.com/mahmoudibrahim/JAMM/releases)_**. 
 
 Versions older than JAMM1.0.7rev2 (including the version used in the publication JAMMv1.0.4rev1) can be found on this page.
 
-## Older Releases
+### Older Releases
 
  * [JAMM v1.0.7rev1](https://drive.google.com/file/d/0B8nxBVNVchN9VnBEMGVjZEtHVlk/view?usp=sharing)
 
