@@ -35,7 +35,7 @@ Changelog: fixed a bug with constructing read count profiles.
 * [JAMM v1.0.4](https://drive.google.com/file/d/0B8nxBVNVchN9V0ttY2EyclJRblE/edit?usp=sharing)
 
 
-## Old Development Versions (Not Released!)
+### Old Development Versions (Not Released!)
 
  * [JAMM v1.0.7](https://drive.google.com/file/d/0B8nxBVNVchN9UEphazg1dW4wR0k/view?usp=sharing)
 
