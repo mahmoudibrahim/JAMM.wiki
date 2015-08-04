@@ -1,6 +1,6 @@
-**This page has what we think could be the best parameters to use with JAMM for some dataset types. It is possible though that for your particular case, other parameters could be better. Parameters provided here are just provided as examples and additional documentation.**
+_This page has what we think could be the best parameters to use with JAMM for some dataset types. It is possible though that for your particular case, other parameters could be better. Parameters provided here are just provided as examples and additional documentation._
 
-**If you have any questions or need help deciding on which parameters to use, please check the [documentation](https://github.com/mahmoudibrahim/JAMM/wiki/Usage) or email us at [this email](http://www.google.com/recaptcha/mailhide/d?k=01vPijd2GG0LEbZV2NyE_rSA==&c=49GEiFp47dZQV_120clczwxYcP3tQ98VWBJtNl6_dBw=) and we'll be happy to help.**
+_If you have any questions or need help deciding on which parameters to use, please check the [documentation](https://github.com/mahmoudibrahim/JAMM/wiki/Usage) or email us at [this email](http://www.google.com/recaptcha/mailhide/d?k=01vPijd2GG0LEbZV2NyE_rSA==&c=49GEiFp47dZQV_120clczwxYcP3tQ98VWBJtNl6_dBw=) and we'll be happy to help._
 
 ### ChIP-Seq, Transcription Factor
 
