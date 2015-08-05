@@ -1,5 +1,11 @@
-Welcome to the JAMM wiki!
+Welcome to the JAMM wiki! The Wiki contains some important documentation and tips on how to use JAMM. 
 
+First things first, you will need to get the latest JAMM release from [this page](https://github.com/mahmoudibrahim/JAMM/releases). Then you should install JAMM on your machine, [this page](https://github.com/mahmoudibrahim/JAMM/wiki/Installing-JAMM) will tell you how. Before you run JAMM, check out the [Usage page](https://github.com/mahmoudibrahim/JAMM/wiki/Usage) which explains all the command line parameters that you can set and if you're still having problems, you can go through a [quick tutorial](https://github.com/mahmoudibrahim/JAMM/wiki/Basic-Tutorial) and look at [parameter recommendations](https://github.com/mahmoudibrahim/JAMM/wiki/JAMM-Parameter-Recommendation).
+
+While you're running JAMM read some [Frequently Asked Questions](https://github.com/mahmoudibrahim/JAMM/wiki/Frequently-Asked-Questions) and [Parameter Recommendations](https://github.com/mahmoudibrahim/JAMM/wiki/JAMM-Parameter-Recommendation). After JAMM is done, you will probably be satisfied with the results :) but we do appreciate you [emailing us](http://www.google.com/recaptcha/mailhide/d?k=01vPijd2GG0LEbZV2NyE_rSA==&c=49GEiFp47dZQV_120clczwxYcP3tQ98VWBJtNl6_dBw=) if you have questions or you run into problems (we really do like getting emails about JAMM, I'm not just saying that).
+
+
+### News and Updates
 
 * **Jul 30 2015:** *New version of JAMM released (v1.0.7rev2)*. This version has some minor bug fixes and some cryptic errors replaced by user-friendly messages.
 
