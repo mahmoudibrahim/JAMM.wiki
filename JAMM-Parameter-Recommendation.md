@@ -54,4 +54,4 @@ You can test different bin sizes if you think the one estimated by JAMM is not g
 ### ATAC-Seq
 ATAC-Seq comes in two flavors in literature: paired-end and single-end. In the single-end case, it's just like DNase-seq (see above). 
 
-In the paired-end case, you will need to do some preprocessing before calling peaks. I'm not explaining that here because it's kind of out of scope. But feel free to [email](http://www.google.com/recaptcha/mailhide/d?k=01vPijd2GG0LEbZV2NyE_rSA==&c=49GEiFp47dZQV_120clczwxYcP3tQ98VWBJtNl6_dBw=) and ask if you need some help if you need some help.
+In the paired-end case, you will need to do some preprocessing before calling peaks. This is explained [on this page](https://github.com/mahmoudibrahim/JAMM/wiki/How-to-Preprocess-ATAC-seq-Data-for-JAMM). If after reading that page you still have any questions, feel free to [email](http://www.google.com/recaptcha/mailhide/d?k=01vPijd2GG0LEbZV2NyE_rSA==&c=49GEiFp47dZQV_120clczwxYcP3tQ98VWBJtNl6_dBw=) and ask.
