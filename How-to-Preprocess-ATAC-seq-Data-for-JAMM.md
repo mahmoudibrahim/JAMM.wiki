@@ -1,0 +1,21 @@
+On this page we will give some notes on how to process ATAC-seq data so that it's ready for peak calling with JAMM.
+
+### ATAC-seq is Paired-end (_almost_ always!)
+
+When an ATAC-seq experiment is performed, the fragments produced will not all have the same length. Some will be small (~200 bp or so on bioanalyzer plots) and some will be bigger. The small ones correspond to fragments that do NOT span nucleosomes. The longer fragments were produced when the transposase cuts in two open regions that separated by one or more nucleosomes. Therefore, those fragments do not correspond fully to open regions only because they span one or more nucleosomes but their starts and ends do mark open regions. 
+
+In some cases, ATAC-seq will be sequenced in single-end mode. This means that there will be no way to tell the size of each fragment from the resulting data. In this case, analysis of ATAC-seq is very straightforward: Take your reads and count the 5' ends (with JAMM, that means using the parameter `-f1`). 
+
+In most cases, ATAC-seq is sequenced in paired-end mode. This means that you do know the size of each fragment and that you can take advantage of this information: it will allow you to generate a nucleosome occupany track from ATAC-seq data in addition to the open region track. To learn how to get the nucleosome track, check [Buenrostro et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2688.html)_. In the rest of this page, we will tell you how to get open regions.
+
+### Use the 5' ends!
+
+To get open regions from paired-end ATAC-seq data using JAMM, you should first generate a paired-end BED file from your paired-end BAM file using `bedtools bamtobed -bedpe`. Before you use bedtools, make sure the bamfile is _name-sorted_ using `samtools sort -n`.
+
+Then you can proceed in two ways:
+
+1. Convert your paired-end BED file into a regular single-end BED file by concatenating the second mate information (typically columns 4,5,6,7,8 and 10) after the first mate information (typically columns 1,2,3,7,8 and 9). Then use this file to call peaks with JAMM with parameter `-f 1`. This way, JAMM will use the 5' ends of the reads to call peaks (just like what you would do with DNase-seq). **Summary:** You are now calling peaks using teh 5' ends of all fragments..just like you would with DNase-seq and single-end ATAC-seq.
+
+2. Use the fragment length information to separate the long fragments (nucleosomal fragments) from the short fragments (open region fragments) similar to what was done in _[Buenrostro et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2688.html)_. Then, use _only_ the open region fragments to call peaks on the short fragments only using JAMM in paired-end mode with the parameters `-t paired`. JAMM will then use the entire fragment length to construct the read coverage profile and call peaks. **Summary:** You are now calling peaks using the entire fragment length from short open region fragments..you ignored all the information from the nucleosomal fragments.
+
+
