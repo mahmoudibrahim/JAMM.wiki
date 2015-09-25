@@ -6,11 +6,11 @@ When an ATAC-seq experiment is performed, the fragments produced will not all ha
 
 In some cases, ATAC-seq will be sequenced in single-end mode. This means that there will be no way to tell the size of each fragment from the resulting data. In this case, analysis of ATAC-seq is very straightforward: Take your reads and count the 5' ends (with JAMM, that means using the parameter `-f1`). 
 
-In most cases, ATAC-seq is sequenced in paired-end mode. This means that you do know the size of each fragment and that you can take advantage of this information: it will allow you to generate a nucleosome occupany track from ATAC-seq data in addition to the open region track. To learn how to get the nucleosome track, check [Buenrostro et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2688.html)_. In the rest of this page, we will tell you how to get open regions.
+In most cases, ATAC-seq is sequenced in paired-end mode. This means that you do know the size of each fragment and that you can take advantage of this information: it will allow you to generate a nucleosome occupany track from ATAC-seq data in addition to the open region track. To learn how to get the nucleosome track, check _[Buenrostro et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2688.html)_. In the rest of this page, we will tell you how to get open regions.
 
 ### Use the 5' ends!
 
-To get open regions from paired-end ATAC-seq data using JAMM, you should first generate a paired-end BED file from your paired-end BAM file using `bedtools bamtobed -bedpe`. Before you use bedtools, make sure the bamfile is _name-sorted_ using `samtools sort -n`.
+To get open regions from paired-end ATAC-seq data using JAMM, you should first generate a paired-end BED file (bedpe) from your paired-end BAM file using `bedtools bamtobed -bedpe`. Before you use bedtools, make sure the bamfile is _name-sorted_ using `samtools sort -n`.
 
 Then you can proceed in two ways:
 
@@ -18,4 +18,6 @@ Then you can proceed in two ways:
 
 2. Use the fragment length information to separate the long fragments (nucleosomal fragments) from the short fragments (open region fragments) similar to what was done in _[Buenrostro et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2688.html)_. Then, use _only_ the open region fragments to call peaks on the short fragments only using JAMM in paired-end mode with the parameters `-t paired`. JAMM will then use the entire fragment length to construct the read coverage profile and call peaks. **Summary:** You are now calling peaks using the entire fragment length from short open region fragments..you ignored all the information from the nucleosomal fragments.
 
+In very informal tests, we found that the first way produces better results, although the output is really very similar. Theoretically, you would use the first way when your data is clean with high signal-to-noise ratio and you want to make sure you capture all peaks present in your data. The second way _might_ be beneficial when your data is bit a noisy with low signal-to-noise ratio and you are hoping to clean it up a bit before calling peaks.
 
+Very soon, example code with example data will be added here to turn this into a proper tutorial, in the mean time if you have any more questions, please don'T hesitate to email us.
