@@ -20,6 +20,17 @@ JAMM is designed this way because the idea behind it is different from the usual
 
 Finally, since JAMMv1.0.6revX, users have the option to apply a signal-to-background fold enrichment cutoff to select only the "top ranking" peaks (see [the documentation](https://github.com/mahmoudibrahim/JAMM/wiki/Usage) for "-e" parameter). However, like mentioned above, it is probably better to use something more theoretically sound like IDR.
 
+
+### JAMM writes a lot of temporary files into TMP directory, how do I change this?
+
+JAMM writes temporary information to desk, by default in the `/tmp` directory. In some shared environments, this becomes problematic because the `/tmp` directory is allocated small space. You can switch the temporary directory that JAMM uses very easily: Go to the `JAMM.sh` file and edit line 79 from
+
+`wdir=$(mktemp -d)`
+
+to
+
+`wdir="/path/to/your/prefered/directory-$ran"`
+
 ### Is JAMM Deterministic?
 
 No. JAMM is not a deterministic program. **However, since version 1.0.7rev1, all randomiztaion/sampling steps are done using the same seed. The seed used is reported in JAMM's output and users can change or randomize the seed (see Secondary JAMM parameters in [the documentation](https://github.com/mahmoudibrahim/JAMM/wiki/Usage)).**
@@ -35,7 +46,6 @@ When control files are available, this is no longer an issue.
 In JAMMv1.0.4rev1 (the one used in publication), JAMM initializes the model using the top 10^-3 windows (all of them, no random selection!) in the chromosome.
 
 Starting JAMMv1.0.7rev1, both approaches are available for the user to choose from (see [the documentation](https://github.com/mahmoudibrahim/JAMM/wiki/Usage) for "-i" parameter).
-
 
 ### What is this "Value Not Used" Error?
 
