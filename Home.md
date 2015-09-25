@@ -4,7 +4,7 @@ First things first, you will need to get the latest JAMM release from [this page
 
 While you're running JAMM read some [Frequently Asked Questions](https://github.com/mahmoudibrahim/JAMM/wiki/Frequently-Asked-Questions). After JAMM is done, you will probably be satisfied with the results :) but we do appreciate you [emailing us](http://www.google.com/recaptcha/mailhide/d?k=01vPijd2GG0LEbZV2NyE_rSA==&c=49GEiFp47dZQV_120clczwxYcP3tQ98VWBJtNl6_dBw=) if you have questions or you run into problems (we really do like getting emails about JAMM, I'm not just saying that).
 
-Finally, please do check out [tips on pre-processing ATAC-seq](https://github.com/mahmoudibrahim/JAMM/wiki/How-to-Preprocess-ATAC-seq-Data-for-JAMM) for calling peaks with JAMM.
+Finally, please do check out [our tips on pre-processing ATAC-seq](https://github.com/mahmoudibrahim/JAMM/wiki/How-to-Preprocess-ATAC-seq-Data-for-JAMM) for calling peaks with JAMM if you're analyzing ATAC-seq data.
 
 ### News and Updates
 
