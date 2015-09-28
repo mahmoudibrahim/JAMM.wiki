@@ -20,6 +20,9 @@ JAMM is designed this way because the idea behind it is different from the usual
 
 Finally, since JAMMv1.0.6revX, users have the option to apply a signal-to-background fold enrichment cutoff to select only the "top ranking" peaks (see [the documentation](https://github.com/mahmoudibrahim/JAMM/wiki/Usage) for "-e" parameter). However, like mentioned above, it is probably better to use something more theoretically sound like IDR.
 
+### How do I prepare a paired-end BED file (bedpe) for JAMM?
+
+If you have have a paired-end BAM file. You should first name sort it using `samtools sort -n`. Then, convert the sorted BAM file to a BEDPE file using `bedtools bamtobed -bedpe`. Make sure the resulting file ends in `.bed`. JAMM will only recognize files that end in `.bed`
 
 ### JAMM writes a lot of temporary files into TMP directory, how do I change this?
 
