@@ -20,7 +20,7 @@ _Note: Chromosomes with "." in their name currently cause problems and will not 
 
 Genome size file is a tab delimited file with chromosome name in the first column and chromosome size (length) in the second column. Chromosome names must match those in the bed file. The file must be withOUT any headers.
 
-Genome size files for UCSC genome assemblies can be obtained using the [fetchChromSize UCSC](http://hgdownload.cse.ucsc.edu/admin/exe/) script.
+Genome size files for most used genome assemblies can be downloaded [here](https://drive.google.com/file/d/0B8nxBVNVchN9bzEtdm5wNko2bWM/view?usp=sharing). Otherwise, all UCSC genome assemblies can be obtained using the [fetchChromSize UCSC](http://hgdownload.cse.ucsc.edu/admin/exe/) script.
 
 _Note: Chromosomes with "." in their name currently cause problems and will not be analyzed properly. We will fix this in future versions._
 
