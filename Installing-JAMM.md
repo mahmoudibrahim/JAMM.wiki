@@ -4,7 +4,7 @@
 
 **Step 2. Make sure you are on a Linux system**
 
-**Step 3. Make sure you have R (version 3 or later) and Perl installed**
+**Step 3. Make sure you have R (version 3 or later), awk and Perl installed**
 
 **Step 4. Install the following R packages: signal - mclust (versions 4 or 5)**
 
