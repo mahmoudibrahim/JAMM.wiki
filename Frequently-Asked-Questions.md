@@ -36,7 +36,7 @@ to
 
 ### Is JAMM Deterministic?
 
-No. JAMM is not a deterministic program. **However, since version 1.0.7rev1, all randomiztaion/sampling steps are done using the same seed. The seed used is reported in JAMM's output and users can change or randomize the seed (see Secondary JAMM parameters in [the documentation](https://github.com/mahmoudibrahim/JAMM/wiki/Usage)).**
+No. JAMM is not a deterministic program per se**, but for all practical reasons, it is deterministic. Since version 1.0.7rev1, all randomiztaion/sampling steps are done using the same seed. The seed used is reported in JAMM's output and users can change or randomize the seed (see Secondary JAMM parameters in [the documentation](https://github.com/mahmoudibrahim/JAMM/wiki/Usage)).**
 
 The main sources for variability are:
 
