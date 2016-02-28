@@ -79,7 +79,7 @@ Once you produced this file, you can load your BAM file "myFastqFile.sam.filtere
 
 ## 6. Step Six: convert your BAM file into a BED file:
 
-BED files are simple files that are text, tab-delimited files defining genomic coordinates. BAM files can be converted into BED files. Those are bigger files but can be easier to analyze and manipulate. To convert your final BAM file into a BED file, type:
+BED files are simple files that are text, tab-delimited files defining genomic coordinates. BAM files can be converted into BED files. BED files are bigger files but can be easier to analyze and manipulate. To convert your final BAM file into a BED file, type:
 
 `bedtools bamtobed -i /home/someusername/myFastqFile.sam.filtered.sam.bam.sorted.bam.nodup.bam > /home/someusername/myFastqFile.sam.filtered.sam.bam.sorted.bam.nodup.bam.bed`
 
