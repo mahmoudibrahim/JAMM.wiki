@@ -28,7 +28,7 @@ You can run bowtie2 like so:
 
 "myFastqFile.sam" is the output file. They are called SAM files and define where your reads are in the genome, along with other information about the quality of the alignment, the mismatches in the alignment and so on.
 
-Bowtie2 will also output some information about the alignment statistics directly to the terminal. Take note of those numbers. If alignment percentage is low (I'd say < 90% or 80%), something might be off with your data. This can be that your reads need adapter trimming. We will not cover this here, but one thing you can do is check the quality of your fastq file using a tool called FastQC: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+Bowtie2 will also output some information about the alignment statistics directly to the terminal. Take note of those numbers. If alignment percentage is low (I'd say < 90% or 80%), something might be off with your data. This can be that your reads need adapter trimming. We will not cover this here, but one thing you can do is check the quality of your fastq file using a program called FastQC: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/
 
 ## 2. Step Two, filter your SAM file for nonuniquely aligned reads that have two or less mismatches:
 
