@@ -20,7 +20,7 @@ Finally, please do check out [our tips on pre-processing ATAC-seq](https://githu
 
 * **Feb 18 2015:** *New version of JAMM released (v1.0.7rev1)*. This version introduces clustering model initialization options among other things, optional PCR duplicates filtering and reports the seed used for all randomization/sampling steps.
 
-* **Jan 14 2015:** New questions and answers have been added to the [https://code.google.com/p/jamm-peak-finder/wiki/FAQs FAQs wiki page]. Why does JAMM output a large number of peaks? What is the "filtered" list?...Those questions and more are answered in the [https://code.google.com/p/jamm-peak-finder/wiki/FAQs FAQs wiki page]!
+* **Jan 14 2015:** New questions and answers have been added to the [FAQs wiki page](https://code.google.com/p/jamm-peak-finder/wiki/FAQs). Why does JAMM output a large number of peaks? What is the "filtered" list?...Those questions and more are answered in the [FAQs wiki page](https://code.google.com/p/jamm-peak-finder/wiki/FAQs)!
 
 * **Dec 06 2014:** *New version of JAMM released (v1.0.6rev3)*. This version fixes a bug related to bash localization that affects peak score sorting for some users. You can read more in the changelog. 
 
