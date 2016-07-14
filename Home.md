@@ -8,6 +8,8 @@ Finally, please do check out [our tips on pre-processing ATAC-seq](https://githu
 
 ### News and Updates
 
+* **July 14 2016:** *New version of JAMM released (v1.0.7rev5)*. This version adds -T parameter for custom temporary directory (thanks to @amathelier) as well as streamlined code and fixed bugs in peakfinder.r.
+
 * **June 07 2016:** *New version of JAMM released (v1.0.7rev4)*. This version has a fix for a minor bug in enriched window finding.
 
 * **Mar 28 2016:** *New version of JAMM released (v1.0.7rev3)*. This version has some bug fixes with automated threshold calculation that caused it to be very slow and with paired-end handling.
