@@ -4,13 +4,11 @@ The page will have more data coming in the future, so check back regularly. If y
 
 
 ## ENCODE Data - Human (hg19)
-**- DNase-Seq / GM12878:** [Download Peaks](https://www.dropbox.com/s/jgr4jl2tzet35mm/gm12878_DNaseDukeWashU_JAMMpeaks.zip?dl=0)
+**- DNase-Seq / GM12878:** [Download Peaks](https://www.dropbox.com/s/wuxujx95v647d5z/gm12878_DNaseDukeWashU_JAMMpeaks.zip?dl=0)
 
-**- DNase-Seq / K562:** [Download Peaks](https://www.dropbox.com/s/t02jewjyhyj6s4p/k562_DNaseDukeWashU_JAMMpeaks.zip?dl=0)
-
-
+**- DNase-Seq / K562:** [Download Peaks](https://www.dropbox.com/s/5qwnwjg0u3nwj3l/k562_DNaseDukeWashU_JAMMpeaks.zip?dl=0)
 
 
-**Processed results coming soon...**
-- ENCODE Gm12878 and K562 DNase-Seq BigWig Files
-- ENCODE CTCF ChIP-Seq in GM12878 and K562 
+
+
+**More processed results coming soon...**
