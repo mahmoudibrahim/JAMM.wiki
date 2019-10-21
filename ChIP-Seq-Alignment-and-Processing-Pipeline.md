@@ -98,3 +98,10 @@ This command will give you a large list of peaks, so that you can decide on how 
 `bash /path/to/JAMM/folder/JAMM.sh -s /home/someusername -g /path/to/your/chromosome/size/file -o /home/someusername -e auto`
 
 This will give you a thresholded list of peaks. Check other pages on the WIKI to find out more about how to run JAMM and its output.
+
+
+## Questions or Corrections or Comments?
+
+* send me an email [here](http://scr.im/jammpro) 
+* reach out on [twitter](https://twitter.com/ur_fav_gene)
+
