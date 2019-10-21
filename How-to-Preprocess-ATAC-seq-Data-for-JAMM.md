@@ -1,5 +1,7 @@
 On this page we will give some notes on how to process ATAC-seq data so that it's ready for peak calling with JAMM.
 
+> Update (Oct. 2019): The information in this tutorial may be a bit outdated, please check out the methods section in this manuscript for a more recent pipeline. You can also contact me (see below) if you have questions, or need help.
+
 ### ATAC-seq is Paired-end (_almost_ always!)
 
 When an ATAC-seq experiment is performed, the fragments produced will not all have the same length. Some will be small (~200 bp or so on bioanalyzer plots) and some will be bigger. The small ones correspond to fragments that do NOT span nucleosomes. The longer fragments correspond to cases where the transposase cuts in two open regions that are separated by one or more nucleosomes. Therefore, those fragments do NOT correspond fully to open regions only because they span one or more nucleosomes but their starts and ends DO mark open regions. 
@@ -21,3 +23,8 @@ Then you can proceed in two ways:
 In very informal tests, we found that the first way produces better results, although the output is really very similar. Theoretically, you would use the first way when your data is clean with high signal-to-noise ratio and you want to make sure you capture all peaks present in your data. The second way _might_ be beneficial when your data is bit a noisy with low signal-to-noise ratio and you are hoping to clean it up a bit before calling peaks.
 
 Very soon, example code with example data will be added here to turn this into a proper tutorial. In the meantime if you have any more questions, please don'T hesitate to email us.
+
+## Questions or Corrections or Comments?
+
+* send me an email [here](http://scr.im/jammpro) 
+* reach out on [twitter](https://twitter.com/ur_fav_gene)
