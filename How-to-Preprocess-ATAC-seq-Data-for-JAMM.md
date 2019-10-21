@@ -1,6 +1,6 @@
-On this page we will give some notes on how to process ATAC-seq data so that it's ready for peak calling with JAMM.
+> Update (Oct. 2019): The information in this tutorial may be a bit outdated, please check out the methods section in [this manuscript](https://www.nature.com/articles/s41467-018-06962-z) for a more recent pipeline. You can also contact me (see below) if you have questions, or need help.
 
-> Update (Oct. 2019): The information in this tutorial may be a bit outdated, please check out the methods section in this manuscript for a more recent pipeline. You can also contact me (see below) if you have questions, or need help.
+On this page we will give some notes on how to process ATAC-seq data so that it's ready for peak calling with JAMM.
 
 ### ATAC-seq is Paired-end (_almost_ always!)
 
